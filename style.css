@@ -1,0 +1,99 @@
+* {
+    margin: 0;
+    box-sizing: border-box;
+}
+.bg {
+    min-height: 100svh;
+    padding: 20px;
+    background: url('./stars_bg.jpg') repeat #000;
+    position: relative;
+}
+.sun {
+    border-radius: 50%;
+    height: 300px;
+    width: 300px;
+    position: absolute;
+    top: 0;
+    left: 0;
+    bottom: 0;
+    right: 0;
+    margin: auto;
+    background: radial-gradient(circle at 80px 80px, yellow, #000);
+    animation: aylansun 5s linear infinite;
+}
+@keyframes aylansun {
+    100% {
+        rotate: 360deg;
+    }
+}
+.circle {
+    height: 600px;
+    width: 600px;
+    border-radius: 50%;
+    border: 3px solid gray;
+    position: absolute;
+    top: 0;
+    left: 0;
+    bottom: 0;
+    right: 0;
+    margin: auto;
+}
+.earth {
+    position: absolute;
+    height: 120px;
+    width: 120px;
+    border-radius: 50%;
+    background: radial-gradient(circle at 100px 100px, blue, #eee);
+    top: 0;
+    left: 0;
+    bottom: 0;
+    right: 0;
+    margin: auto;
+    translate: 300px;
+    animation: aylan 3s linear infinite;
+}
+@keyframes aylan {
+    100% {
+        rotate: 360deg;
+    }
+}
+.moon {
+    height: 50px;
+    width: 50px;
+    border-radius: 50%;
+    background: radial-gradient(circle at 50px 50px, green, #fff);
+    position: absolute;
+    top: 0;
+    left: 0;
+    bottom: 0;
+    right: 0;
+    margin: auto;
+    translate: 100px;
+    animation: aylan2 2s linear infinite;
+}
+@keyframes aylan2 {
+    100% {
+        rotate: 360deg;
+    }
+}
+
+@media screen and (max-width: 900px) {
+    .sun {
+        width: 100px;
+        height: 100px;
+    }
+    .circle {
+        width: 220px;
+        height: 220px;
+    }
+    .earth {
+        width: 50px;
+        height: 50px;
+        translate: 110px;
+    }
+    .moon {
+        width: 20px;
+        height: 20px;
+        translate: 40px;
+    }
+}
